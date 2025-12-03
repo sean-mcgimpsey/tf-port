@@ -1,0 +1,10 @@
+identifier: example-service
+name: Example Service
+description: Example service for Port GitOps sync
+owner: platform-team
+lifecycle: active
+tier: medium
+properties:
+  repo_url: https://github.com/my-org/example-service
+  language: node
+  runtime: kubernetes
